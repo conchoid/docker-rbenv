@@ -9,9 +9,9 @@ This repository contains Dockerfiles to install [rbenv/rbenv](https://github.com
 ```sh
 docker buildx build \
   --platform linux/amd64,linux/arm64 \
-  --output type=oci,dest=rbenv-oci.tar,name=conchoid/docker-rbenv:v1.3.2-3-4.0.10-trixie \
+  --output type=oci,dest=rbenv-oci.tar,name=conchoid/docker-rbenv:v1.3.2-4-4.0.10-trixie \
   -f 4.0-trixie/Dockerfile 4.0-trixie
 ```
 
-The result is an OCI image archive containing a multi-platform index. To push it to a registry instead, replace `--output` with `--push` and use `-t conchoid/docker-rbenv:v1.3.2-3-4.0.10-trixie`.
+The result is an OCI image archive containing a multi-platform index. To push it to a registry instead, replace `--output` with `--push` and use `-t conchoid/docker-rbenv:v1.3.2-4-4.0.10-trixie`.
 
